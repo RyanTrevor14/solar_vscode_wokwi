@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "author": "Ryan Trevor (Ryan Slick)",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-breadboard",
+      "id": "bb1",
+      "top": -310.2,
+      "left": -429.2,
+      "attrs": {}
+    },
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": -268.8,
+      "left": -590.36,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo1",
+      "top": -88.4,
+      "left": -48,
+      "attrs": { "horn": "double" }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo2",
+      "top": -69.2,
+      "left": -432,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr1",
+      "top": 147.2,
+      "left": -364,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr2",
+      "top": 233.6,
+      "left": -210.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr3",
+      "top": 60.8,
+      "left": -191.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr4",
+      "top": 137.6,
+      "left": 0.8,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    ["esp:TX", "$serialMonitor:RX", "", []],
+    ["esp:RX", "$serialMonitor:TX", "", []],
+    ["esp:3V3", "bb1:bp.2", "green", ["h0"]],
+    ["esp:GND.3", "bb1:bn.2", "black", ["h0"]],
+    ["servo2:V+", "bb1:bp.4", "green", ["h0"]],
+    ["servo1:V+", "bb1:bp.6", "green", ["h0"]],
+    ["servo2:GND", "bb1:bn.5", "black", ["h0"]],
+    ["servo1:GND", "bb1:bn.7", "black", ["h0"]],
+    ["esp:18", "servo1:PWM", "red", ["h0"]],
+    ["servo2:PWM", "esp:19", "red", ["h0"]],
+    ["ldr3:VCC", "bb1:bp.10", "limegreen", ["h0"]],
+    ["ldr1:VCC", "bb1:bp.11", "limegreen", ["h0"]],
+    ["ldr4:VCC", "bb1:bp.14", "limegreen", ["h0"]],
+    ["ldr2:VCC", "bb1:bp.24", "limegreen", ["h0"]],
+    ["ldr3:GND", "bb1:bn.9", "black", ["h0"]],
+    ["ldr1:GND", "bb1:bn.12", "black", ["h0"]],
+    ["ldr4:GND", "bb1:bn.15", "black", ["h0"]],
+    ["ldr2:GND", "bb1:bn.25", "black", ["h0"]],
+    ["ldr3:AO", "esp:32", "red", ["h0"]],
+    ["ldr2:AO", "esp:33", "orange", ["h0"]],
+    ["ldr1:AO", "esp:34", "magenta", ["h-422.4", "v-279.1"]],
+    ["ldr4:AO", "esp:35", "cyan", ["h0"]]
+  ],
+  "dependencies": {}
+}

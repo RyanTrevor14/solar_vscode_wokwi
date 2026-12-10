@@ -1,0 +1,3 @@
+"Off-grid clinics and schools in Uganda lose up to 35% of potential solar energy to static mounting, while conventional trackers waste battery power hunting shadows during tropical cloud cover. We built HelioPulse: a hybrid astronomical-optical solar maximizer paired with a predictive Notion operations hub. It tracks the sun with millimeter precision, locks into energy-saving mode during cloud cover, and uses live telemetry in Notion to assess panel health and forecast tomorrow’s available power—helping communities schedule critical loads before batteries run dry."
+
+API Token: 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
